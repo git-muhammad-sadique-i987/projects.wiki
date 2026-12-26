@@ -6,6 +6,7 @@ Lead Infrastructure Engineer
 - [1. Edge hardening](https://github.com/git-muhammad-sadique-i987/projects/wiki/Hardening-456-Edge-Devices-A-Layered-Security-Programme)
 - [2. Centralised AAA](https://github.com/git-muhammad-sadique-i987/projects/wiki/One-Login-Path-for-Three-Vendors-Centralised-AAA-with-TACACS)
 - [3. Firewall HA and DR](https://github.com/git-muhammad-sadique-i987/projects/wiki/When-One-Firewall-Carries-Every-Site-Firewall-HA-VPN-and-DR-BCP)
+- [HVAC cooling fault](https://github.com/git-muhammad-sadique-i987/projects/wiki/HVAC-Cooling-Fault-that-took-The-Entire-Data-Centre-Down)
 
 **Client engagements**
 

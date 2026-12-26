@@ -22,6 +22,12 @@ A three-part series on network security work in a large government network. Site
 | 2 | [One Login Path for Three Vendors](https://github.com/git-muhammad-sadique-i987/projects/wiki/One-Login-Path-for-Three-Vendors-Centralised-AAA-with-TACACS) | Central authentication, role-based access and command accounting with TACACS+ |
 | 3 | [When One Firewall Carries Every Site](https://github.com/git-muhammad-sadique-i987/projects/wiki/When-One-Firewall-Carries-Every-Site-Firewall-HA-VPN-and-DR-BCP) | Clustering the aggregation firewall, running it as the hub for more than a hundred site VPNs, and proving the DR plan in a live exercise |
 
+A separate case study, on the facility side of the same kind of work.
+
+| Case study | What it covers |
+|---|---|
+| [HVAC Cooling Fault that took The Entire Data Centre Down](https://github.com/git-muhammad-sadique-i987/projects/wiki/HVAC-Cooling-Fault-that-took-The-Entire-Data-Centre-Down) | Cooling units that faulted together, traced by elimination to an AVR (Automatic Voltage Regulator) set about 10 volts too low. Generator running hours fell 73 percent in the year after the fix |
+
 ## Client engagements
 
 | Write-up | Client | What it covers |
