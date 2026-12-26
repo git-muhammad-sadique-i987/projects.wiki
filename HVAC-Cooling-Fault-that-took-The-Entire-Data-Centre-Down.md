@@ -231,6 +231,7 @@ Some running hours remain in any year, because generators also cover utility out
 ## What I would tell someone doing the same
 
 - **Ask what the failing things share.** The same fault on several machines at the same moment points at power, controls or network before it points at the machines.
+- **An alarm is only a clue.** It does not always tell you the root cause. You still have to find the real problem and fix it.
 - **Check what an alarm is really measuring.** A meter with no supply reads zero, and zero is below every limit.
 - **Ask why the workaround works.** The fault never appeared on generator power. Whatever the generator skipped was the place to look.
 - **Compare a value with what it should be.** A reading can sit inside its limits and still be the cause.
